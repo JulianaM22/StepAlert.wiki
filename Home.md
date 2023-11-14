@@ -4,7 +4,7 @@ A safety package to attach to older vehicles lacking backup sensors and similar 
 **ECE 196 FA23**: Presented by Leo Naab, Theresa Pia Tovey, and Juliana Miller collectively known as W.I.P.
 
 ## Project Description
-Placeholder
+Our goal was to create something that could lower the chance of personal vehicle accidents with pedestrians. While our solution is not yet commercializable, we explored novel ways of integrating LiDAR sensors and alert systems to warn both pedestrians and the driver in the event of an imminent collision.
 
 ## Meet the Team
 Placeholder
