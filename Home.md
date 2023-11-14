@@ -19,7 +19,7 @@ Placeholder
 Placeholder
 
 ## Workshop
-PLcaeholder
+placeholder
 
 ## Resources
 Placeholder
