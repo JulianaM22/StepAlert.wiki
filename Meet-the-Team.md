@@ -1,6 +1,13 @@
 
 ## Team Members:
 
+### *Juliana Miller*
+
+description
+
+### *Theresa Pia Tovey*
+
+description
 
 ### *Leo Naab*
 
