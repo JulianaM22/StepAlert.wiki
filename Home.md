@@ -10,7 +10,7 @@ Our goal was to create something that could lower the chance of personal vehicle
 [Meet our team](https://github.com/JulianaM22/StepAlert/wiki/Meet-the-Team)
 
 ## Project Schematics
-![Flowchart of operatatin](../images/196schematic.png)
+![Flowchart of operation](https://github.com/JulianaM22/StepAlert/blob/main/images/196schematic.png)
 
 ## Video Demonstration
 Placeholder
