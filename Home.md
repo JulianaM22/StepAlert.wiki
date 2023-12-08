@@ -21,9 +21,7 @@ board so each board can come to their own conclusion on when to buzz. Currently,
 
 ![Flowchart of operation](images/196schematic.png)
 
-## Video Demonstration
-
-<iframe src="https://drive.google.com/file/d/1hjFN32h_YUy01jUwbOk6PjRLoBPxr-s7/preview" width="640" height="480" allow="autoplay"></iframe>
+## [Video Demonstration](https://drive.google.com/file/d/1hjFN32h_YUy01jUwbOk6PjRLoBPxr-s7/view?usp=sharing)
 
 
 Placeholder
