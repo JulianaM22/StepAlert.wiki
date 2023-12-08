@@ -12,7 +12,7 @@ Our goal was to create something that could lower the chance of personal vehicle
 
 ## Project Schematics
 
-![Flowchart_of_operation](images/schematic196.png)
+![Flowchart_of_operation](images/196schematic.png)
 
 ## Video Demonstration
 Placeholder
