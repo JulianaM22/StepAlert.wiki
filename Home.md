@@ -7,9 +7,11 @@ A safety package to attach to older vehicles lacking backup sensors and similar 
 Our goal was to create something that could lower the chance of personal vehicle accidents with pedestrians. While our solution is not yet commercializable, we explored novel ways of integrating LiDAR sensors and alert systems to warn both pedestrians and the driver in the event of an imminent collision.
 
 ## [Meet our team](https://github.com/JulianaM22/StepAlert/wiki/Meet-the-Team)
+
 ![Our team](images/196TeamPhoto.jpg)
 
 ## Project Schematics
+
 ![Flowchart of operation](images/196schematic.png)
 
 ## Video Demonstration
