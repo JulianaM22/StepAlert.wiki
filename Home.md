@@ -8,13 +8,24 @@ Our goal was to create something that could lower the chance of personal vehicle
 
 ## [Meet our team](wiki/Meet-the-Team)
 
-![Our_team](images/TeamPhoto196.jpg)
+![Our team](images/TeamPhoto196.jpg)
 
 ## Project Schematics
 
-![Flowchart_of_operation](images/196schematic.png)
+Our system in its current form consists of two main parts. The first is stuck to the bumper of the car that has a LiDAR distance sensor, a buzzer, and an ESP32 for BLE 
+communication. The second is a small buzzer board, also based on the ESP32, which sits inside the car next to the driver. 
+
+When the LiDAR data shows that the vehicle is rapidly approaching an object, both the buzzer outside and the buzzer inside the car will chime to alert
+both the pedestrian and the driver of an imminent collision. Currently, this is achieved by sending the LiDAR data over BLE to the inside buzzer
+board so each board can come to their own conclusion on when to buzz. Currently, the logic is equivalent so the buzzers will always chime at the same time.
+
+![Flowchart of operation](images/196schematic.png)
 
 ## Video Demonstration
+
+<iframe src="https://drive.google.com/file/d/1hjFN32h_YUy01jUwbOk6PjRLoBPxr-s7/preview" width="640" height="480" allow="autoplay"></iframe>
+
+
 Placeholder
 
 ## Presentation Slide Deck
