@@ -8,11 +8,11 @@ Our goal was to create something that could lower the chance of personal vehicle
 
 ## [Meet our team](wiki/Meet-the-Team)
 
-![Our_team](images/196TeamPhoto.jpg)
+![Our_team](images/TeamPhoto196.jpg)
 
 ## Project Schematics
 
-![Flowchart_of_operation](images/196schematic.png)
+![Flowchart_of_operation](images/schematic196.png)
 
 ## Video Demonstration
 Placeholder
