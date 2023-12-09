@@ -24,6 +24,6 @@ Theresa Pia is an Electrical Engineering student with emphasis in integrated cir
 </br>
 
 ### *Leo Naab*
-<img src="images/Leo.png" width="400">  
+<img src="images/LeoWallace.png" width="400">  
 
 Leo is an Electrical Engineering student at UCSD, class of 2024. his depth is Computer System Design. He is passionate about digital electronics, programming, and discrete mathematics.
