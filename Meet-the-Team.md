@@ -15,10 +15,8 @@ introduce engineering to students.
 </br>
 
 ### *Theresa Pia Tovey*
-<img src="images/TheresaPia.png" width="400">
 
-Theresa Pia is an Electrical Engineering student at UCSD, class of 2025. She has been involved in IA duties in many different classes, helping explain engineering
-to new students.
+Theresa Pia is an Electrical Engineering student with emphasis in integrated circuits and digital signal processing at UCSD, graduating in March of 2025. She also enjoys teaching as she has been involved in IA duties in many different classes, helping explain digital design, analog circuits, and programming to new students.
 
 </br>
 </br>
