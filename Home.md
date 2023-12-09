@@ -38,6 +38,10 @@ Here is an example of the data we are able to get out of our LiDAR. This data is
 
 <img src="images/196LidarData.png" width="800">
 
+And this is our first prototype for the solar charging pcb. It was non-functional and not used in the project, but it has since been redesigned
+
+<img src="images/solar_pcb.jpg" width="400">
+
 ## [Video Demonstration](https://drive.google.com/file/d/1hjFN32h_YUy01jUwbOk6PjRLoBPxr-s7/view?usp=sharing)
 
 
@@ -77,3 +81,11 @@ https://github.com/AdinAck/EnVision-Tutorial-Lamp/wiki/Firmware#bluetooth
 
 Another was the Arduino BLE webpage, which explained BLE protocol well, and allowed us to understand and explain what our bluetooth code was doing.     
 https://www.arduino.cc/reference/en/libraries/arduinoble/
+
+And even though we had significant library incompatibilities with our LiDAR Arduino library, this is the only library where we were able to get 
+any functions working:      
+https://github.com/sparkfun/SparkFun_LIDARLitev4_Arduino_Library/blob/main/src/LIDARLite_v4LED.cpp
+
+For PCB design, Texas Instruments had really detailed datasheets for their parts, which took most of the unknowns out of designing an effectiv pcb. 
+Here is an example:     
+https://www.ti.com/lit/ds/symlink/bq29200.pdf?ts=1698688161348&ref_url=https%3A%2F%2Fwww.google.com%2F
